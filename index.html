@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sticky Header Example</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: #333;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 20px;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    main {
+      padding: 20px;
+    }
+
+    .content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .content p {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Sticky Header - Always on Top
+  </header>
+
+  <main>
+    <div class="content">
+      <h2>Scroll Down</h2>
+      <!-- Dummy content -->
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin vel ligula nec sapien cursus aliquet.</p>
+      <p>Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+      <p>Phasellus viverra, felis ac tincidunt pretium, justo arcu feugiat mauris, eget gravida eros nisi in ipsum.</p>
+      <p>Sed congue nulla sed massa suscipit posuere.</p>
+      <p>Etiam eget sem nec tortor sollicitudin varius at nec massa.</p>
+      <p>Nam tincidunt turpis at nibh fermentum, at tempor ex ultricies.</p>
+      <p>Aliquam erat volutpat. Curabitur finibus cursus diam vel efficitur.</p>
+      <p>Donec nec lorem nec turpis dapibus porttitor.</p>
+      <p>Integer nec libero nec turpis fermentum hendrerit.</p>
+      <p>Aenean malesuada justo eget risus ornare, vitae varius leo viverra.</p>
+    </div>
+  </main>
+
+</body>
+</html>
